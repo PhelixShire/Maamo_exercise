@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p id="num1"></p>;
+    <p id="num2"></p>;
+    <p id="num3"></p>;
+    <p id="num4"></p>;
+    <p id="num5"></p>;
+
+    <script>
+
+        // Number 1a
+
+        var grade = prompt("Input your grade (A, B, C, D, F): ");
+
+        switch (grade.toUpperCase()) {
+            case "A":
+            case "B":
+                num1.innerHTML = "Excellent";
+                break;
+            case "C":
+                num1.innerHTML = "You passed.";
+                break;
+            case "D":
+                num1.innerHTML = "Needs improvement";
+                break;
+            case "F":
+                num1.innerHTML = "Failed";
+                break;
+            default:
+                num1.innerHTML = "Please enter a valid grade.";
+        }
+
+        // Number 1b
+
+        var gradeAgain = prompt("Input your grade (A, B, C, D, F): ");
+
+        if (gradeAgain.toUpperCase() == "A" || gradeAgain.toUpperCase() == "B") {
+            num2.innerHTML = "Excellent";
+
+        } else if (gradeAgain.toUpperCase() == "C") {
+            num2.innerHTML = "You passed.";
+
+        } else if (gradeAgain.toUpperCase() == "D") {
+            num2.innerHTML = "Needs improvement";
+
+        } else if (gradeAgain.toUpperCase() == "F") {
+            num2.innerHTML = "Failed";
+
+        } else {
+            num2.innerHTML = "Please enter a valid grade.";
+        }
+
+        // Number 2
+
+                // Number 1
+
+                // var hasId = prompt("Are you wearing your school ID? (yes/no): ");
+
+                // if (hasId.toLowerCase() == "yes") {
+                    // num1.innerHTML = "Welcome to the event!";
+                // } else {
+                    // num1.innerHTML = "Please show your ID.";
+                // }
+
+            // This is the switch version for this item.
+
+        var hasId = prompt("Are you wearing your school ID? (yes/no): ");
+
+        switch (hasId.toLowerCase()) {
+            case "yes":
+                num3.innerHTML = "Welcome to the event!";
+                break;
+            case "no":
+                num3.innerHTML = "Please show your ID.";
+                break;
+            default:
+                num3.innerHTML = "Please show your id.";
+        }
+
+                // Number 2
+
+                // var isStudent = prompt("Are you a student? (yes/no): ");
+                // var isSenior = prompt("Are you a senior citizen? (yes/no): ");
+
+                // if (isStudent.toLowerCase() == "yes" || isSenior.toLowerCase() == "yes") {
+                    // num2.innerHTML = "You get a discounted fare.";
+                // } else {
+                    // num2.innerHTML = "You will pay the regular fare.";
+                // }
+
+            // This is the switch version for this item.
+
+        var isStudent = prompt("Are you a student? (yes/no): ");
+        var isSenior = prompt("Are you a senior citizen? (yes/no): ");
+
+        switch (true) {
+            case (isStudent.toLowerCase() == "yes" || isSenior.toLowerCase() == "yes"):
+                num4.innerHTML = "You get a discounted fare.";
+                break;
+            default:
+                num4.innerHTML = "You will pay the regular fare.";
+        }
+
+                // Number 3
+
+                // var score = prompt("What is your test score? (0-100): ");
+
+                // if (score >= 90 && score <= 100) {
+                    // num3.innerHTML = "Excellent";
+                // } else if (score >= 75 && score < 90) {
+                    // num3.innerHTML = "Good job";
+                // } else if (score >= 60 && score < 75) {
+                    // num3.innerHTML = "You passed";
+                // } else if (score < 60) {
+                    // num3.innerHTML = "You need to review";
+                // } else if (score < 0 || score > 100) {
+                    // num3.innerHTML = "Invalid score";
+                // }
+
+            // This is the switch version for this item.
+
+        var score = prompt("What is your test score? (0-100): ");
+
+        switch (true) {
+            case (score >= 90 && score <= 100):
+                num5.innerHTML = "Excellent";
+                break;
+            case (score >= 75 && score < 90):
+                num5.innerHTML = "Good job";
+                break;
+            case (score >= 60 && score < 75):
+                num5.innerHTML = "You passed";
+                break;
+            case (score < 60 && score >= 0):
+                num5.innerHTML = "You need to review";
+                break;
+            default:
+                num5.innerHTML = "Invalid score";
+        }
+
+            // For number 5, 6, and 7, you can NOT convert them to switch statements because they loops and they have multiple conditions. 
+            // They cannot be easily represented in a switch statement.
+            // Switch statements are used when you have a single variable unlike if statements.
+
+    </script>
+
+</body>
+
+</html>
