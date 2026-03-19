@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+
+    <p id="num1"></p>;
+    <p id="num2"></p>;
+    <p id="num3"></p>;
+    <p id="num4"></p>;
+    <p id="num5"></p>;
+    <p id="num6"></p>;
+    <p id="num7"></p>;
+
+    <script>
+
+        // Number 1
+
+        var hasId = prompt("Are you wearing your school ID? (yes/no): ");
+
+        if (hasId.toLowerCase() == "yes") {
+            num1.innerHTML = "Welcome to the event!";
+        } else {
+            num1.innerHTML = "Please show your ID.";
+        }
+
+        // Number 2
+
+        var isStudent = prompt("Are you a student? (yes/no): ");
+        var isSenior = prompt("Are you a senior citizen? (yes/no): ");
+
+        if (isStudent.toLowerCase() == "yes" || isSenior.toLowerCase() == "yes") {
+            num2.innerHTML = "You get a discounted fare.";
+        } else {
+            num2.innerHTML = "You will pay the regular fare.";
+        }
+
+        // Number 3
+
+        var score = prompt("What is your test score? (0-100): ");
+
+        if (score >= 90 && score <= 100) {
+            num3.innerHTML = "Excellent";
+        } else if (score >= 75 && score < 90) {
+            num3.innerHTML = "Good job";
+        } else if (score >= 60 && score < 75) {
+            num3.innerHTML = "You passed";
+        } else if (score < 60) {
+            num3.innerHTML = "You need to review";
+        } else if (score < 0 || score > 100) {
+            num3.innerHTML = "Invalid score";
+        }
+
+        // Number 4
+
+        var choice = prompt("Choose from A, B, or C: ");
+
+        switch (choice.toUpperCase()) {
+            case "A":
+                num4.innerHTML = "1GB for 1 day.";
+                break;
+            case "B":
+                num4.innerHTML = "5GB for 7 days.";
+                break;
+            case "C":
+                num4.innerHTML = "10GB for 30 days.";
+                break;
+            default:
+                num4.innerHTML = "Invalid choice.";
+        }
+
+        // Number 5
+
+        var name = prompt("Enter your full name: ");
+        name = name.toLowerCase();
+
+        var count = 0;
+
+        for (let i = 0; i < name.length; i++) { 
+            if (name[i] === "a" || name[i] === "e" || name[i] === "i" || name[i] === "o" || name[i] === "u") {
+                count++;
+            }
+        } num5.innerHTML = "You name contains " + count + " vowels.";
+
+        // Number 6
+
+        var userName = prompt("Enter your username: ");
+        userName = userName.toLowerCase();
+
+        var count = 0;
+
+        for (let i = 0; i < userName.length; i++) { 
+
+            count++;
+
+            if ( userName[i] === " ") {
+                num6.innerHTML = "Username must not contain spaces.";
+            } else if (userName.length < 6) {
+                num6.innerHTML = "Username must be at least 6 characters long.";
+            } else {
+                num6.innerHTML = "Valid username.";
+            }
+            
+        }
+
+        // Number 7
+
+        var attempts = 0;
+        var password = prompt("Enter your password: ");
+
+        password = "Grade9JS";
+
+        while (attempts < 3) {
+            if (password === "Grade9JS") {
+                num7.innerHTML = "Password correct.";
+                break;
+            } else {
+                password = prompt("Incorrect password. Please try again: ");
+                attempts++;
+            }
+        }
+
+        if (attempts === 3) {
+            num7.innerHTML = "Too many failed attempts. Please try again later.";
+        }
+
+    </script>
+
+</body>
+</html>
